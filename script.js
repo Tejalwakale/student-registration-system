@@ -21,7 +21,7 @@ form.addEventListener("submit", function (e) {
   const email = document.getElementById("email").value.trim();
   const contact = document.getElementById("contact").value.trim();
 
-  // ================= VALIDATION =================
+  //  VALIDATION 
 
   // Empty check
   if (!name || !id || !email || !contact) {
@@ -59,7 +59,7 @@ form.addEventListener("submit", function (e) {
     return;
   }
 
-  // ================= ADD / UPDATE =================
+  //  ADD / UPDATE 
 
   const student = { name, id, email, contact };
 
@@ -81,7 +81,7 @@ form.addEventListener("submit", function (e) {
   displayStudents();
 });
 
-// ================= DISPLAY FUNCTION =================
+// DISPLAY FUNCTION
 function displayStudents() {
   studentList.innerHTML = "";
 
@@ -101,7 +101,7 @@ function displayStudents() {
     studentList.innerHTML += row;
   });
 
-  // ================= SCROLLBAR HANDLING =================
+  //  SCROLLBAR HANDLING 
   // If more than 5 records → show scroll
   if (students.length > 5) {
     tableContainer.style.maxHeight = "300px";
@@ -112,7 +112,7 @@ function displayStudents() {
   }
 }
 
-// ================= DELETE FUNCTION =================
+// DELETE FUNCTION 
 function deleteStudent(index) {
   if (confirm("Are you sure you want to delete this record?")) {
     students.splice(index, 1);
@@ -121,7 +121,7 @@ function deleteStudent(index) {
   }
 }
 
-// ================= EDIT FUNCTION =================
+//  EDIT FUNCTION - populate form with existing data
 function editStudent(index) {
   const student = students[index];
 
@@ -133,7 +133,7 @@ function editStudent(index) {
   editIndex = index;
 }
 
-// ================= OPTIONAL: CLEAR ALL DATA =================
+//  CLEAR ALL DATA
 function clearAllData() {
   if (confirm("Delete all student records?")) {
     localStorage.removeItem("students");

@@ -18,7 +18,7 @@ body {
 /* SIDEBAR */
 .sidebar {
   width: 220px;
-  background: #1e293b;
+  background: #2d0e34;
   color: white;
   padding: 20px;
 }
@@ -39,7 +39,7 @@ body {
 
 .sidebar li:hover,
 .sidebar .active {
-  background: #334155;
+  background: #a788ae;
 }
 
 /* MAIN */
@@ -49,19 +49,27 @@ body {
 
 /* TOPBAR */
 .topbar {
-  background: white;
+  background: #51215c;
   padding: 15px 20px;
   box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  align-content: center;
 }
 
-/* CONTENT */
-.content {
-  padding: 20px;
+ h1 {
+  color: white;
+  font-size: 24px;
+}
+
+p {
+  color: #cbd5e1;
+  font-size: 14px;
+  margin-top: 5px;
+
 }
 
 /* CARD */
 .card {
-  background: white;
+  background: rgb(218, 152, 218);
   padding: 20px;
   margin-bottom: 20px;
   border-radius: 10px;
@@ -79,12 +87,12 @@ input {
   padding: 10px;
   flex: 1;
   min-width: 180px;
-  border: 1px solid #ccc;
+  border: 1px solid #070707;
   border-radius: 6px;
 }
 
 button {
-  background: #2563eb;
+  background: #00287f95;
   color: white;
   border: none;
   padding: 10px 15px;
@@ -128,7 +136,7 @@ th, td {
 }
 
 .delete {
-  background: #ef4444;
+  background: #930101a4;
   padding: 6px 10px;
   border: none;
   color: white;
