@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <h2>Admin Panel</h2>
+      <ul>
+        <li class="active">Dashboard</li>
+        <li>Students</li>
+        <li>Settings</li>
+      </ul>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <div class="main">
+
+      <!-- TOPBAR -->
+      <header class="topbar">
+        <h1>Student Registration System</h1>
+      </header>
+
+      <!-- CONTENT -->
+      <div class="content">
+
+        <!-- FORM CARD -->
+        <div class="card">
+          <h2>Add Student</h2>
+
+          <form id="studentForm">
+            <input type="text" id="name" placeholder="Student Name" />
+            <input type="text" id="studentId" placeholder="Student ID" />
+            <input type="email" id="email" placeholder="Email ID" />
+            <input type="text" id="contact" placeholder="Contact Number" />
+            <button type="submit">Add Student</button>
+          </form>
+        </div>
+
+        <!-- TABLE CARD -->
+        <div class="card">
+          <h2>Student Records</h2>
+
+          <div class="table-container">
+            <table>
+              <thead>
+                <tr>
+                  <th>Name</th>
+                  <th>ID</th>
+                  <th>Email</th>
+                  <th>Contact</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="studentList"></tbody>
+            </table>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
